@@ -6,6 +6,33 @@
    ========================================================== */
 window.PROJECTS = [
   {
+    id: 'sasana-niaga',
+    title: 'Sasana Niaga Shop Lot Rental Management System',
+    kind: 'Workshop 1 project at UTeM',
+    category: 'Console application',
+    summary: 'A C++ console application with a MySQL database that replaces manual shop lot rental records at Sasana Niaga. Administrators and merchants can check lot availability, handle rental applications and calculate the upfront payment.',
+    problem: 'Merchants had to visit the bursar\'s office in person to check availability and apply. Manual records led to duplicate data, shop lots that were hard to track, and mistakes when calculating rent and deposits.',
+    objectives: [
+      'Build a console-based C++ application with a MySQL database and full create, read, update, delete and search functions for merchants, shop lots and rental applications.',
+      'Change a shop lot\'s status automatically when a rental application is approved, and calculate the upfront payment from the monthly rent and the deposit.',
+      'Give administrators a report that shows the occupancy rate of the shop lots.'
+    ],
+    features: [
+      'Merchant management with unique SSM registration numbers',
+      'Shop lot management with live status (Available or Occupied)',
+      'Rental applications that link a merchant to an available lot',
+      'Automatic status change to Occupied when an application is approved',
+      'Payment and invoice module for the upfront payment',
+      'Separate Administrator and Merchant logins and menus',
+      'Summary reports for administrators',
+      'Input validation and database error handling'
+    ],
+    tech: ['C++', 'MySQL', 'MySQL Connector/C++', 'Console (CLI)'],
+    images: ['assets/images/projects/sasana-dashboard.jpg', 'assets/images/projects/sasana-lots.jpg', 'assets/images/projects/sasana-structure.jpg', 'assets/images/projects/sasana-erd.jpg', 'assets/images/projects/sasana-flowchart.jpg'],
+    github: '',
+    demo: ''
+  },
+  {
     id: 'booking',
     title: 'Construction & Renovation Booking System',
     kind: 'Final year project for M.Y.D Enterprise, 5 August to 13 November 2024',
